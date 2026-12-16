@@ -1,0 +1,28 @@
+/* Typography only. Keeps your brown palette and just makes the text readable. */
+body {
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2, h3, h4 { font-optical-sizing: auto; }
+::selection { background: #FF3D8B; color: #fff; }
+
+/* Bodoni stays for headings, a bit heavier so the thin strokes don't vanish on brown */
+section h2 { font-weight: 500; letter-spacing: 0.01em; }
+section dt { font-weight: 500; }
+
+/* Big intro lines: clean sans instead of hairline serif */
+section .big {
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  font-size: clamp(1.3rem, 2.2vw, 1.8rem);
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0;
+  color: #F1E9F7;
+}
+section .muted {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: rgba(230, 224, 240, 0.82);
+}
+section dd { line-height: 1.65; }

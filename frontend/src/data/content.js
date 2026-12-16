@@ -1,3 +1,11 @@
+// Contact details live here so every component uses the same links.
+// NOTE: your old Hero and Contact files had two different LinkedIn URLs. Confirm this one.
+export const profile = {
+  email: "sharmasujana420@gmail.com",
+  github: "https://github.com/Sujana-deve",
+  linkedin: "https://www.linkedin.com/in/sujana-sharma-b2230b416/"
+};
+
 export const projects = [
   {
     title: "Bookify",
@@ -46,6 +54,21 @@ export const projects = [
     stack: ["Django ORM", "Auth Middleware", "Python"],
     link: "https://github.com/Sujana-deve/blogging-app",
     visual: "blogapp"
+  },
+  // New entries: add the real links, or leave link empty and the row shows without one.
+  {
+    title: "Skyslab",
+    type: "Browser Game",
+    description: "A stacking game where you build a skyscraper at night, with altitude zones and wind. Built as a single HTML and JavaScript file.",
+    stack: ["HTML", "JavaScript"],
+    link: ""
+  },
+  {
+    title: "CommentBot",
+    type: "Chrome Extension · Internship Project",
+    description: "Manifest V3 extension that automates LinkedIn commenting with two AI providers, comment variant rotation, and ramp-up scheduling. Built during my internship at BrandBuilder.",
+    stack: ["Chrome Extension (MV3)", "JavaScript", "Playwright", "Jest"],
+    link: ""
   }
 ];
 
