@@ -1,0 +1,121 @@
+/* Contact section in the brown palette. CSS only, Contact.jsx and the form logic stay untouched.
+   Save this as src/contact.css (replace the old one). Already imported in main.jsx. */
+
+section#contact {
+  color: #F1E9F7;
+  background:
+    radial-gradient(760px 460px at 90% 6%, rgba(255, 61, 139, 0.16), transparent 62%),
+    radial-gradient(720px 520px at 0% 100%, rgba(232, 178, 125, 0.16), transparent 62%),
+    radial-gradient(rgba(230, 224, 240, 0.07) 1px, transparent 1.5px) 0 0 / 18px 18px,
+    linear-gradient(160deg, #2f2018 0%, #4a3324 55%, #5c4030 100%);
+}
+
+/* every piece of text on the section: warm off-white (beats the old dark colours) */
+section#contact h2,
+section#contact h3,
+section#contact p,
+section#contact span,
+section#contact dd,
+section#contact li,
+section#contact strong,
+section#contact div { color: #F1E9F7; }
+section#contact h2 { color: #E6E0F0; }
+section#contact .muted,
+section#contact dt,
+section#contact small { color: rgba(230, 224, 240, 0.68); }
+
+/* hairlines between the contact rows */
+section#contact :is(div, dl, ul, li, hr, form, dd, dt) { border-color: rgba(230, 224, 240, 0.22); }
+
+/* ---------- fields ---------- */
+section#contact label { display: block; font-size: 0.92rem; font-weight: 600; color: #E6E0F0; }
+
+section#contact input,
+section#contact textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 0.55rem;
+  padding: 0.95rem 1.1rem;
+  font: inherit;
+  color: #F8F3FB;
+  caret-color: #FF3D8B;
+  background: rgba(230, 224, 240, 0.07);
+  border: 1.5px solid rgba(230, 224, 240, 0.28);
+  border-radius: 14px;
+  transition: border-color 0.2s, box-shadow 0.25s, background 0.2s, transform 0.25s;
+}
+section#contact textarea { min-height: 9.5rem; resize: vertical; line-height: 1.6; }
+section#contact input::placeholder,
+section#contact textarea::placeholder { color: rgba(230, 224, 240, 0.45); }
+
+section#contact input:hover,
+section#contact textarea:hover { border-color: rgba(230, 224, 240, 0.55); }
+
+section#contact input:focus,
+section#contact textarea:focus {
+  outline: none;
+  background: rgba(230, 224, 240, 0.13);
+  border-color: #E6E0F0;
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 0 4px rgba(255, 61, 139, 0.2),
+    0 16px 28px -18px rgba(0, 0, 0, 0.7);
+}
+
+/* browser autofill would turn the fields yellow-white; keep them dark */
+section#contact input:-webkit-autofill {
+  -webkit-text-fill-color: #F8F3FB;
+  -webkit-box-shadow: 0 0 0 40px #4a3324 inset;
+  transition: background-color 9999s;
+}
+
+/* ---------- send button: light pill with a sliding arrow ---------- */
+section#contact form button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font: inherit;
+  font-weight: 600;
+  color: #3b2a1e;
+  background: #E6E0F0;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.95rem 1.8rem;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+section#contact form button::after {
+  content: '\2192';
+  display: inline-block;
+  transition: transform 0.25s;
+}
+section#contact form button:hover {
+  background: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px -14px rgba(0, 0, 0, 0.7);
+}
+section#contact form button:hover::after { transform: translateX(5px); }
+section#contact form button:active { transform: translateY(0); }
+section#contact form button:disabled { opacity: 0.6; cursor: wait; transform: none; }
+section#contact form button:disabled::after { transform: none; }
+
+/* ---------- links: pink underline that draws in ---------- */
+section#contact a {
+  color: #F1E9F7;
+  text-decoration: none;
+  background: linear-gradient(#FF3D8B, #FF3D8B) 0 100% / 0 2px no-repeat;
+  transition: background-size 0.3s ease, color 0.2s;
+}
+section#contact a:hover { background-size: 100% 2px; color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  section#contact input,
+  section#contact textarea,
+  section#contact form button,
+  section#contact form button::after,
+  section#contact a { transition: none; }
+  section#contact input:focus,
+  section#contact textarea:focus,
+  section#contact form button:hover { transform: none; }
+}
