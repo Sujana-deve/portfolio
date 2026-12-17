@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import './typography.css' // must come after index.css so it wins
+import './Typography.css'
 import './motion.css'
 import App from './App.jsx'
 
